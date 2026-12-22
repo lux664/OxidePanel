@@ -1,0 +1,60 @@
+# Graphite: dark, neutral and dense. Opaque greys, small radii, compact
+# spacing, muted badge tints, barely any shadow.
+# Dark only: in light mode it still renders dark.
+name = "Graphite"
+description = "Dark, neutral and dense. Opaque window, tight spacing."
+density = "compact"
+backdrop = "none"
+
+[font]
+family = "Segoe UI"
+size = 13
+
+[radius]
+small = 3
+medium = 5
+large = 7
+
+[effects]
+elevation = 0.3
+selection_bar = false
+
+[dark]
+window = "#161616"
+window_backdrop = "#161616"
+sidebar = "transparent"
+sheet = "#1c1c1c"
+sheet_border = "#2c2c2c"
+surface = "#232323"
+surface_hover = "#2a2a2a"
+surface_active = "#303030"
+surface_raised = "#282828"
+subtle_hover = "#ffffff/6"
+subtle_active = "#ffffff/4"
+border = "#303030"
+border_strong = "#464646"
+divider = "#2b2b2b"
+outline = "#808080"
+text = "#e8e8e8"
+text_muted = "#b2b2b2"
+text_disabled = "#666666"
+accent_hover = "accent+4"
+accent_active = "accent-4"
+accent_subtle = "accent/14"
+control = "#2a2a2a"
+control_hover = "#333333"
+control_active = "#262626"
+control_border = "#3e3e3e"
+input = "#181818"
+segment = "#3c3c3c"
+focus_ring = "accent+15"
+scrim = "#000000/55"
+danger_fill = "#d13438"
+danger_hover = "#bd2c30"
+shadow = "#000000/45"
+tint_1 = "#86a9d6"
+tint_2 = "#8ab27d"
+tint_3 = "#cfa36e"
+tint_4 = "#cf93b0"
+tint_5 = "#74b9b1"
+tint_6 = "#a0a6ad"

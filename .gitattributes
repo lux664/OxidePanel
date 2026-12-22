@@ -1,0 +1,13 @@
+# Normalise line endings: LF in the repository and working tree for text.
+* text=auto eol=lf
+
+# Windows-only scripts keep CRLF so PowerShell and cmd read them as expected.
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binary assets.
+*.png binary
+*.ico binary
+*.jpg binary
+*.ttf binary

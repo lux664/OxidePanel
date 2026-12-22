@@ -1,0 +1,63 @@
+[package]
+name = "op-helper"
+description = "OxidePanel elevated helper: pipe server, peer verification, request handlers over backend traits, machine-change journal."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "oxidepanel-helper"
+path = "src/main.rs"
+# The binary is a thin shell around the library; its logic is tested there.
+test = false
+
+# Runs the real pipe server and client, unelevated, as threads and child
+# processes of the test binary. It re-executes itself, so it has its own main.
+[[test]]
+name = "channel"
+path = "tests/channel.rs"
+harness = false
+
+[features]
+# Embeds a `requireAdministrator` manifest in the helper binary (design 1.2).
+# Off by default: with it, a stray shell launch of the binary during
+# development would raise a UAC prompt. Release packaging turns it on.
+require-admin-manifest = []
+
+[dependencies]
+op-proto.workspace = true
+serde.workspace = true
+postcard.workspace = true
+
+# A strict subset of the features op-win already enables.
+[target.'cfg(windows)'.dependencies.windows]
+workspace = true
+features = [
+    "Win32_Foundation",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+    "Win32_Networking_WinSock",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com",
+    "Win32_System_Environment",
+    "Win32_System_IO",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Pipes",
+    "Win32_System_Registry",
+    "Win32_System_RemoteDesktop",
+    "Win32_System_Services",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+]

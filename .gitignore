@@ -1,0 +1,14 @@
+# Build output
+/target/
+**/target/
+/spike-target/
+
+# Editor and OS noise
+*.pdb
+Thumbs.db
+.vs/
+.idea/
+*.swp
+
+# Packaging output (tools/package.ps1)
+/dist/

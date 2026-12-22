@@ -1,0 +1,258 @@
+# name|title|description|keywords (;)|category|admin (n/c/r/?)|builds (min-max)|group
+# One row per ms-settings: page. id = ms.<name>, value = ms-settings:<name>.
+home|Settings home|Landing page of the Windows Settings app.|settings;home;main page;open settings;windows settings|other|n|22000-|
+system|System|Top-level System group of Settings: display, sound, power, storage and more.|system;settings;pc settings;computer settings|power-system|n|10240-|
+display|Display|Screen resolution, scale, orientation, multiple monitors and brightness.|display;screen;monitor;resolution;scale;dpi;text size;brightness;orientation;multiple displays;second monitor;extend;duplicate;refresh rate|power-system|n|10240-|g.display
+display-advanced|Advanced display|Refresh rate, color profile and adapter info for a monitor.|refresh rate;hz;144hz;60hz;monitor info;display adapter;color profile;dynamic refresh|power-system|n|10240-|g.display-advanced
+display-advancedgraphics|Graphics|Per-app GPU preference and graphics options.|graphics;gpu;high performance gpu;graphics preference;integrated graphics;discrete gpu;nvidia;amd;hardware accelerated gpu scheduling;hags;variable refresh rate;windowed games optimizations|power-system|n|10240-|
+display-advancedgraphics-default|Default graphics settings|Default graphics options applied to apps without their own GPU setting.|default graphics settings;gpu defaults;auto hdr;optimizations for windowed games|power-system|n|22000-|
+display-hdr|HDR|HDR and Auto HDR settings for the display.|hdr;high dynamic range;auto hdr;sdr brightness;hdr video;wide color|power-system|n|22000-|
+nightlight|Night light|Warm the screen colors at night to reduce blue light.|night light;blue light;eye strain;warm colors;color temperature;f.lux;night mode;sunset|power-system|n|10240-|
+screenrotation|Screen rotation|Orientation lock for tablets and convertibles.|rotation lock;auto rotate;orientation lock;tablet rotate;landscape;portrait|power-system|n|10240-|
+sound|Sound|Output and input devices, volume and sound options.|sound;audio;volume;speaker;speakers;microphone;mic;headphones;output device;input device;mute;no sound;audio device|power-system|n|10240-|g.sound
+sound-devices|Manage sound devices|Enable or disable individual audio output and input devices.|sound devices;disable speaker;enable microphone;audio devices;disabled devices;hdmi audio|power-system|n|22000-|g.sound-devices
+sound-defaultoutputproperties|Output device properties|Properties page for the default sound output device.|speaker properties;output properties;spatial sound;sample rate;audio enhancements;bass boost;loudness|power-system|n|22000-|
+sound-defaultinputproperties|Input device properties|Properties page for the default microphone.|microphone properties;input properties;mic volume;mic boost;mic test;noise suppression|power-system|n|22000-|
+sound-properties|Sound device properties|Properties page for a selected sound device.|device properties;audio device properties;sound card|power-system|n|22000-|
+sound-voicetyping|Voice typing sound|Sound options tied to voice typing.|voice typing;dictation;speech input;win h|power-system|n|22000-|
+apps-volume|Volume mixer|Per-app volume and device routing.|volume mixer;app volume;per app volume;sound mixer;route app audio;sndvol|power-system|n|10240-|
+notifications|Notifications|Choose which apps and system features may show notifications.|notifications;notification center;toast;banners;do not disturb;alerts;sounds for notifications;lock screen notifications|power-system|n|10240-|
+quiethours|Do not disturb|Silence notifications and set focus rules.|do not disturb;dnd;focus assist;quiet hours;mute notifications;quiet moments|power-system|n|10240-|
+quietmomentsscheduled|Do not disturb schedule|Scheduled quiet hours for notifications.|focus schedule;scheduled dnd;quiet hours;auto do not disturb|power-system|n|10240-|
+quietmomentspresentation|Do not disturb while presenting|Automatic quiet mode when duplicating the display.|presentation mode;duplicate display dnd;focus presenting|power-system|n|10240-|
+quietmomentsgame|Do not disturb while gaming|Automatic quiet mode while playing full-screen games.|game focus;gaming dnd;full screen focus;playing a game|power-system|n|10240-|
+powersleep|Power and battery|Sleep timers, screen timeout, power mode and battery usage.|power;sleep;screen timeout;turn off screen;power mode;battery;best performance;battery saver;when plugged in;idle;hibernate;sleep after;never sleep;power options;power plan|power-system|n|10240-|g.power
+batterysaver|Battery saver|Turn on battery saver and set its threshold.|battery saver;low battery;energy saver;extend battery;save power|power-system|n|10240-|
+batterysaver-settings|Battery saver settings|Threshold and brightness rules for battery saver.|battery saver settings;battery threshold;lower brightness battery saver;turn on automatically|power-system|n|10240-|
+batterysaver-usagedetails|Battery usage details|See which apps drain the battery.|battery usage;battery drain;app battery use;power usage per app;what is using battery|power-system|n|10240-|
+energyrecommendations|Energy recommendations|Suggestions to cut power use and carbon impact.|energy recommendations;save energy;power tips;carbon;eco;energy saving|power-system|n|22621-|
+storagesense|Storage|Disk usage overview and Storage Sense cleanup.|storage;disk space;free up space;storage sense;temporary files;clean up;disk usage;low disk space;c drive full;recycle bin;downloads cleanup|power-system|n|10240-|g.storage
+storagepolicies|Storage Sense configuration|Schedule Storage Sense and set when to delete temp files.|storage sense;auto cleanup;delete temporary files;recycle bin policy;downloads folder cleanup|power-system|n|10240-|
+storagerecommendations|Cleanup recommendations|Suggested files to remove to recover disk space.|cleanup recommendations;large files;unused apps;sync cloud content;free space|power-system|n|22000-|
+savelocations|Save locations|Choose where new apps, documents, music and photos are saved by default.|save location;default save location;new content saved;move apps drive;documents location;change save folder|power-system|n|10240-|
+disksandvolumes|Disks and volumes|List drives, create and format volumes, manage partitions.|disks;volumes;partition;format drive;drive letter;disk management;create volume;dev drive;usb drive;bitlocker;resize partition|power-system|n|22621-|g.disks
+systemcomponents|System components|Manage built-in Windows components and their settings.|system components;built in apps;windows components;repair component|power-system|n|26100-|
+multitasking|Multitasking|Snap windows, virtual desktops and Alt+Tab behavior.|multitasking;snap;snap layouts;virtual desktops;alt tab;window snapping;desktops;title bar shake|power-system|n|10240-|
+multitasking-sgupdate|Multitasking snap groups|Snap group related options in Multitasking.|snap groups;snap assist;tabs in alt tab|power-system|n|22000-|
+project|Project to this PC|Cast or project another screen to this PC.|project;cast;miracast;wireless display;connect to pc;project to this pc|power-system|n|10240-|g.projection
+crossdevice|Nearby sharing and shared experiences|Share with nearby devices and continue tasks across devices.|nearby sharing;shared experiences;share across devices;continue on pc;airdrop;cross device|power-system|n|10240-|
+clipboard|Clipboard|Clipboard history, sync and clearing.|clipboard;clipboard history;win v;paste;sync clipboard;clear clipboard;copy paste history|power-system|n|10240-|
+remotedesktop|Remote Desktop|Enable inbound Remote Desktop connections.|remote desktop;rdp;remote access;mstsc;allow remote connections;network level authentication;nla|power-system|c|10240-|g.remote
+about|About|PC name, specs, Windows edition and version, and related links.|about;about this pc;pc name;rename pc;computer name;windows version;edition;build number;specs;processor;ram;system type;device specifications;product id;windows specifications;copy specs|power-system|n|10240-|g.about-system
+deviceencryption|Device encryption|Turn device encryption on or off.|device encryption;bitlocker;encrypt drive;recovery key;encryption|power-system|c|10240-|g.bitlocker
+activation|Activation|Activation state, product key and Microsoft account link.|activation;product key;license;activate windows;change product key;digital license;not activated;genuine|power-system|n|10240-|
+troubleshoot|Troubleshoot|Run built-in troubleshooters.|troubleshoot;troubleshooter;fix problems;diagnose;network troubleshooter;audio troubleshooter;windows update troubleshooter|power-system|n|10240-|g.troubleshoot
+recovery|Recovery|Reset this PC, advanced startup, go back and fix problems.|recovery;reset this pc;factory reset;advanced startup;safe mode;go back;reinstall windows;bios;uefi settings;restart to advanced options;fresh start;boot options|power-system|n|10240-|g.recovery
+developers|For developers|Developer mode, terminal and developer-oriented tweaks.|developer mode;for developers;sideload;file explorer developer;terminal default;long paths;show extensions;hidden files;windows terminal|power-system|n|10240-|
+windowsinsider|Windows Insider Program|Join or manage Insider preview channels.|insider;windows insider;preview builds;dev channel;beta channel;release preview;flight|other|n|10240-|
+windowsinsider-optin|Windows Insider sign up|Opt in to the Insider program.|insider opt in;join insider;preview channel|other|n|10240-|
+system-resume|Resume|Pick up where you left off across devices.|resume;continue on pc;pick up where you left off;phone handoff|power-system|n|26100-|
+deviceusage|Device usage|Tell Windows how you use this device for tailored suggestions.|device usage;personalized tips;gaming usage;business usage;tailored experiences|power-system|n|10240-|
+presence|Presence sensing|Wake and lock when you approach or leave the PC.|presence sensing;adaptive dimming;wake on approach;lock on leave;human presence|power-system|n|22621-|
+presence-onlookerdetection|Onlooker detection|Dim screen when someone else looks at it.|onlooker;shoulder surfing;privacy dim;look away|power-system|n|22621-|
+bluetooth|Bluetooth and devices|Pair Bluetooth devices and manage connected hardware.|bluetooth;pair;pair bluetooth;bluetooth pair;add device;connect headphones;connect mouse;connect keyboard;wireless device;turn on bluetooth;bluetooth off;paired devices;airpods|personal-devices|n|10240-|g.bluetooth
+connecteddevices|Devices|Add and remove Bluetooth and other connected devices.|devices;connected devices;add device;remove device;usb devices;wireless display;dock|personal-devices|n|10240-|
+devices|Devices list|List of devices connected to this PC.|device list;my devices;hardware list|personal-devices|n|22000-|
+mobile-devices|Mobile devices|Link a phone and manage Phone Link.|phone link;mobile devices;link phone;android;iphone;your phone;text from pc|personal-devices|n|22000-|
+mobile-devices-addphone|Add phone|Start linking a phone to this PC.|add phone;link android;phone link setup|personal-devices|n|10240-|
+mobile-devices-addphone-direct|Add phone directly|Direct entry to the phone linking flow.|link phone directly;qr code phone|personal-devices|n|10240-|
+printers|Printers and scanners|Add, remove and set up printers and scanners.|printers;printer;scanner;add printer;remove printer;default printer;print queue;print server;wifi printer;printer driver;pdf printer;fax|personal-devices|n|10240-|g.printers
+printers-autodiscovery|Printer discovery|Automatic discovery and setup of nearby printers.|printer discovery;auto add printers;network printers;download over metered|personal-devices|n|22000-|
+camera|Cameras|Manage connected cameras and webcam defaults.|camera;webcam;camera brightness;default camera;add camera;disable camera;external webcam|personal-devices|n|22000-|g.camera
+mousetouchpad|Mouse|Pointer speed, buttons and scroll behavior.|mouse;mouse speed;pointer speed;cursor speed;primary button;left handed;scroll lines;mouse acceleration;mouse sensitivity;dpi;scroll direction|personal-devices|n|22000-|g.mouse
+devices-touchpad|Touchpad|Touchpad gestures, taps and scroll direction.|touchpad;trackpad;gestures;tap to click;two finger scroll;three finger swipe;natural scrolling;disable touchpad|personal-devices|n|10240-|
+devices-touch|Touch|Touch input gestures and options.|touch screen;touch gestures;finger input;touch feedback|personal-devices|n|22000-|
+devices-keyboard|Keyboard devices|Keyboard device related options.|keyboard;hardware keyboard;keyboard layout;sticky keys shortcut|personal-devices|n|22000-|
+keyboard|Keyboard settings|On-screen and hardware keyboard options.|keyboard settings;on screen keyboard;keyboard shortcut language;alt shift;input method hotkeys;keyboard layout;switch keyboard layout|personal-devices|n|22000-|g.keyboard
+keyboard-advanced|Advanced keyboard settings|Input language hotkeys and default input method.|advanced keyboard;input method override;language bar;default input method;use desktop language bar|personal-devices|n|22000-|
+typing|Typing|Autocorrect, text suggestions and typing insights.|typing;autocorrect;spell check;text suggestions;highlight misspelled words;multilingual text suggestions;typing insights|personal-devices|n|10240-|g.typing
+devicestyping-hwkbtextsuggestions|Hardware keyboard text suggestions|Text suggestions while typing on a physical keyboard.|text suggestions;hardware keyboard suggestions;predictive text|personal-devices|n|10240-|
+pen|Pen and Windows Ink|Pen button actions, handwriting and ink workspace.|pen;stylus;windows ink;handwriting;surface pen;pen shortcuts;ink workspace|personal-devices|n|10240-|g.pen
+pen-button|Pen shortcuts|Choose what the pen buttons do.|pen button;pen click;pen double click;pen shortcuts|personal-devices|n|22000-|
+wheel|Wheel|Surface Dial and wheel device options.|surface dial;wheel;dial;radial menu|personal-devices|n|10240-|
+usb|USB|USB connection notifications and charging behavior.|usb;usb notifications;usb charging;usb error;usb connection problems|personal-devices|n|10240-|
+autoplay|AutoPlay|Choose defaults for drives and media when plugged in.|autoplay;removable drive;memory card;dvd;default action for usb;plugged in drive|personal-devices|n|10240-|g.autoplay
+personalization|Personalization|Top-level group for background, colors, themes, lock screen and taskbar.|personalization;customize;appearance;look and feel;wallpaper;desktop appearance|personal-devices|n|10240-|g.personalization
+personalization-background|Background|Desktop wallpaper, slideshow and solid color.|background;wallpaper;desktop background;slideshow;spotlight;picture;solid color;change wallpaper;desktop picture|personal-devices|n|10240-|
+personalization-colors|Colors|Light or dark mode, accent color and transparency.|colors;dark mode;light mode;accent color;transparency effects;theme color;show accent on title bars;dark theme|personal-devices|n|10240-|
+themes|Themes|Choose, save and apply complete themes.|themes;theme;desktop icon settings;mouse cursor theme;get more themes;high contrast themes|personal-devices|n|10240-|
+lockscreen|Lock screen|Lock screen picture, status and sign-in screen.|lock screen;login screen;lock screen picture;lock screen apps;spotlight;screen saver;sign in screen background|personal-devices|n|10240-|
+personalization-lockscreen|Lock screen personalization|Lock screen picture, status and sign-in screen options.|lock screen picture;lock screen status;sign in background|personal-devices|n|22000-|
+customizelockscreenwidget|Lock screen widgets|Pick widgets shown on the lock screen.|lock screen widgets;weather on lock screen;lock screen status|personal-devices|n|22621-|
+personalization-start|Start|Layout, recommendations and pinned items on the Start menu.|start menu;start;pinned;more pins;recommended;recent files;recently added apps;most used apps;start layout|personal-devices|n|22000-|
+personalization-start-places|Start folders|Choose which folders appear next to the power button on Start.|start folders;settings next to power button;documents on start;downloads on start;file explorer on start|personal-devices|n|10240-|
+personalization-start-companions|Start companions|Companion device and phone options in the Start menu.|start companion;phone on start;mobile devices start|personal-devices|n|26100-|
+taskbar|Taskbar|Taskbar items, alignment, behavior and system tray icons.|taskbar;taskbar alignment;center start;left start;search icon;widgets;task view;combine taskbar buttons;system tray;notification area icons;auto hide taskbar;taskbar corner overflow;multiple displays taskbar|personal-devices|n|22000-|g.taskbar
+personalization-textinput|Text input|Touch keyboard theme and size, emoji panel.|touch keyboard;emoji panel;keyboard theme;keyboard size;text input|personal-devices|n|10240-|
+personalization-textinput-copilot-hardwarekey|Copilot key|Choose what the Copilot hardware key does.|copilot key;hardware key;remap copilot key;copilot button|personal-devices|n|26100-|
+personalization-contextmenu|Context menu|Options for the right-click menu.|context menu;right click menu;show more options;classic menu|personal-devices|n|26100-|
+personalization-contextmenu-extensions|Context menu extensions|Manage extensions that add items to the context menu.|context menu extensions;shell extensions;right click items|personal-devices|n|26100-|
+personalization-copilot|Copilot personalization|Copilot related personalization.|copilot;ai assistant;copilot settings|personal-devices|n|26100-|
+personalization-lighting|Dynamic Lighting|Control RGB lighting on devices.|dynamic lighting;rgb;led lighting;keyboard lighting;lighting effects;razer;corsair|personal-devices|n|22621-|
+fonts|Fonts|Install, preview and remove fonts.|fonts;install font;add font;font list;typeface;uninstall font;ttf;otf;variable fonts|personal-devices|n|10240-|g.fonts
+yourinfo|Your info|Account name, picture and sign-in method.|your info;account picture;profile picture;change name;microsoft account;local account;sign in with local account|personal-devices|n|10240-|g.accounts
+emailandaccounts|Email and accounts|Email, calendar and app accounts, plus work and school.|email accounts;accounts used by apps;add account;microsoft account;outlook account;add work account|personal-devices|n|10240-|
+signinoptions|Sign-in options|Windows Hello, PIN, password and security key.|sign in;sign-in options;pin;change pin;password;windows hello;face recognition;fingerprint;security key;require sign in;auto sign in;dynamic lock;login|personal-devices|n|10240-|
+signinoptions-dynamiclock|Dynamic lock|Lock the PC automatically when your paired phone moves away.|dynamic lock;lock when away;bluetooth lock;phone lock|personal-devices|n|10240-|
+signinoptions-facedataretention|Face data retention|Control how long face data is kept.|face data;windows hello face;biometric data retention|personal-devices|n|22621-|
+signinoptions-launchfaceenrollment|Set up Windows Hello face|Start face recognition enrollment.|face unlock;hello face;enroll face|personal-devices|n|10240-|
+signinoptions-launchfingerprintenrollment|Set up Windows Hello fingerprint|Start fingerprint enrollment.|fingerprint;hello fingerprint;enroll fingerprint|personal-devices|n|10240-|
+signinoptions-launchirisenrollment|Set up Windows Hello iris|Start iris enrollment.|iris;hello iris;eye scan|personal-devices|n|10240-|
+signinoptions-launchpinenrollment|Set up PIN|Start creating or changing your PIN.|pin;set pin;change pin;forgot pin;windows hello pin|personal-devices|n|10240-|
+signinoptions-launchsecuritykeyenrollment|Set up security key|Register a hardware security key.|security key;fido;yubikey;usb key sign in|personal-devices|n|10240-|
+passkeys-advancedoptions|Passkey advanced options|Advanced options for passkeys.|passkeys;advanced passkey options;webauthn|personal-devices|n|26100-|
+savedpasskeys|Saved passkeys|View and remove saved passkeys.|saved passkeys;remove passkey;passkey list|personal-devices|n|26100-|
+otherusers|Family and other users|Add and manage other accounts on this PC.|other users;family;add user;new user;add account;remove user;kiosk;child account;guest account;switch user;family safety|personal-devices|n|10240-|g.accounts-other
+family-group|Family|Microsoft family group and child accounts.|family;family group;parental controls;child account;screen time;family safety|personal-devices|n|10240-|
+workplace|Access work or school|Connect to a work or school account.|work or school;workplace;azure ad join;aad;enroll device;mdm;company account;intune;domain join|personal-devices|n|10240-|
+assignedaccess|Assigned access|Set up a single-app kiosk on this PC.|kiosk;assigned access;single app;lock to one app|personal-devices|n|10240-|
+sync|Sync your settings|Choose what syncs to your Microsoft account.|sync;sync settings;backup settings;sync theme;sync passwords|personal-devices|n|10240-|
+backup|Windows Backup|Back up files, apps and settings to the cloud.|backup;windows backup;onedrive backup;back up files;sync folders;restore;cloud backup|power-system|n|22000-|g.backup
+dateandtime|Date and time|Time zone, automatic time and clock settings.|date;time;time zone;timezone;set time;daylight saving;sync clock;change date;automatic time;24 hour clock;clock wrong;calendar;second clock;taskbar clock|personal-devices|n|10240-|g.datetime
+dateandtime-showClockInNotificationCenter|Clock in notification center|Show seconds and clock in the calendar flyout.|show seconds;clock seconds;notification center clock|personal-devices|n|22621-|
+regionformatting|Region|Country, regional format, date and time formats.|region;regional format;country;date format;time format;measurement units;first day of week;currency;number format;locale|personal-devices|n|10240-|g.region
+regionlanguage|Language and region|Display language, preferred languages and keyboards.|language;display language;preferred languages;add language;windows display language;keyboard language;language pack;input language;change language;keyboard layout;add keyboard layout;switch keyboard layout;remove keyboard|personal-devices|n|10240-|g.region-language
+regionlanguage-adddisplaylanguage|Add a language|Install an extra display language.|add language;install language pack;download language|personal-devices|n|10240-|
+regionlanguage-setdisplaylanguage|Set display language|Choose the Windows display language.|set display language;change windows language|personal-devices|n|10240-|
+regionlanguage-languageoptions|Language options|Language packs, typing and speech options for a language.|language options;handwriting pack;speech pack;keyboards for language|personal-devices|n|10240-|
+regionlanguage-bpmfime|Bopomofo IME|Chinese Traditional Bopomofo keyboard options.|bopomofo;zhuyin;traditional chinese ime|personal-devices|n|10240-|
+regionlanguage-cangjieime|Cangjie IME|Chinese Traditional Cangjie keyboard options.|cangjie;traditional chinese ime|personal-devices|n|10240-|
+regionlanguage-chsime-pinyin|Pinyin IME|Chinese Simplified Pinyin keyboard options.|pinyin;chinese ime;simplified chinese|personal-devices|n|10240-|
+regionlanguage-chsime-pinyin-domainlexicon|Pinyin domain lexicon|Domain lexicon for the Pinyin IME.|pinyin lexicon;ime dictionary|personal-devices|n|10240-|
+regionlanguage-chsime-pinyin-keyconfig|Pinyin key configuration|Key mapping for the Pinyin IME.|pinyin keys;ime keys;shift key ime|personal-devices|n|10240-|
+regionlanguage-chsime-pinyin-udp|Pinyin user-defined phrases|Custom phrases for the Pinyin IME.|pinyin user phrases;custom ime phrases|personal-devices|n|10240-|
+regionlanguage-chsime-wubi|Wubi IME|Chinese Simplified Wubi keyboard options.|wubi;chinese ime|personal-devices|n|10240-|
+regionlanguage-chsime-wubi-udp|Wubi user-defined phrases|Custom phrases for the Wubi IME.|wubi user phrases;wubi custom words;ime user dictionary|personal-devices|n|10240-|
+regionlanguage-jpnime|Japanese IME|Japanese Microsoft IME options.|japanese ime;kana;romaji input;japanese keyboard|personal-devices|n|10240-|
+regionlanguage-korime|Korean IME|Korean Microsoft IME options.|korean ime;hangul;korean keyboard|personal-devices|n|10240-|
+regionlanguage-quickime|Quick IME|Chinese Traditional Quick keyboard options.|quick ime;traditional chinese|personal-devices|n|10240-|
+speech|Speech|Speech language and microphone for voice features.|speech;speech language;voice recognition;text to speech;speak;narrator voice;voices;tts|personal-devices|n|10240-|g.speech
+easeofaccess|Accessibility|Top-level group for vision, hearing and interaction options.|accessibility;ease of access;disability;assistive|personal-devices|n|10240-|g.easeofaccess
+easeofaccess-display|Text size and display|Make text and apps larger and easier to see.|text size;larger text;make text bigger;font size;display accessibility;scale text;show animations|personal-devices|n|10240-|
+easeofaccess-visualeffects|Visual effects|Animations, transparency and scroll bar visibility.|visual effects;animations;always show scroll bars;transparency;notification timeout;turn off animations|personal-devices|n|22000-|
+easeofaccess-mousepointer|Mouse pointer and touch|Pointer color and size.|mouse pointer;cursor size;cursor color;big cursor;pointer size;touch indicator|personal-devices|n|10240-|
+easeofaccess-cursor|Text cursor|Text cursor thickness and indicator.|text cursor;caret;cursor indicator;cursor thickness;blink rate|personal-devices|n|10240-|
+easeofaccess-magnifier|Magnifier|Zoom in on parts of the screen.|magnifier;zoom;screen zoom;magnify;win plus|personal-devices|n|10240-|
+easeofaccess-colorfilter|Color filters|Color filters for color blindness and grayscale.|color filters;color blind;grayscale;inverted colors;protanopia;deuteranopia;tritanopia|personal-devices|n|10240-|
+easeofaccess-highcontrast|Contrast themes|High contrast themes for readability.|high contrast;contrast themes;aquatic;desert;dusk;night sky;alt shift print screen|personal-devices|n|10240-|
+easeofaccess-narrator|Narrator|Screen reader settings.|narrator;screen reader;text to speech reader;narrator voice;narrator shortcut;win ctrl enter|personal-devices|n|10240-|
+easeofaccess-narrator-addhighqualityvoices|Narrator natural voices|Add natural voices for Narrator.|natural voices;narrator voices;download voices|personal-devices|n|22621-|
+easeofaccess-narrator-extensions|Narrator extensions|Extensions for Narrator.|narrator extensions;screen reader add-ons|personal-devices|n|22621-|
+easeofaccess-narrator-mathreading|Narrator math reading|Reading of math content.|math reading;narrator math;mathml|personal-devices|n|22621-|
+easeofaccess-narrator-usebrailledisplay|Narrator braille|Use a braille display with Narrator.|braille;braille display|personal-devices|n|10240-|
+easeofaccess-audio|Audio accessibility|Mono audio and audio alerts.|mono audio;audio alerts;flash screen for sounds;accessibility audio|personal-devices|n|10240-|
+easeofaccess-closedcaptioning|Captions|Closed caption appearance.|closed captions;subtitles;caption style;live captions|personal-devices|n|10240-|
+easeofaccess-hearingaids|Hearing devices|Connect and manage hearing aids.|hearing aids;hearing devices;bluetooth hearing|personal-devices|n|22621-|
+easeofaccess-speechrecognition|Speech recognition|Voice access and speech recognition setup.|speech recognition;voice access;dictation;voice control;voice commands;train your voice|personal-devices|n|10240-|
+easeofaccess-eyecontrol|Eye control|Control the PC with an eye tracker.|eye control;eye tracker;eye gaze;tobii|personal-devices|n|10240-|
+easeofaccess-keyboard|Accessibility keyboard|Sticky keys, filter keys, toggle keys and on-screen keyboard.|sticky keys;filter keys;toggle keys;on screen keyboard;osk;key repeat;shift five times;accessibility keyboard|personal-devices|n|10240-|
+easeofaccess-mouse|Accessibility mouse|Mouse keys and pointer speed for accessibility.|mouse keys;control mouse with keypad;numpad mouse;mouse accessibility|personal-devices|n|10240-|
+easeofaccess-readingassist|Reading assist|Reading and writing assistance.|reading assist;dyslexia;reading tools|personal-devices|n|26100-|
+easeofaccess-screentint|Screen tint|Tint the screen to reduce glare.|screen tint;tint;glare reduction|personal-devices|n|26100-|
+network|Network and internet|Top-level group for Wi-Fi, Ethernet, VPN, proxy and more.|network;internet;connection;wifi;ethernet;no internet;network settings|network|n|10240-|g.network
+network-status|Network status|Current connection state and quick network actions.|network status;internet status;connected;no internet;network reset;data usage;properties;check connection;disconnected|network|n|10240-|g.network-status
+network-wifi|Wi-Fi|Turn Wi-Fi on, pick a network, and open Wi-Fi properties.|wifi;wi-fi;wireless;connect to wifi;wifi password;wifi off;available networks;random hardware addresses;wifi not working;hidden network|network|n|10240-|g.wifi
+network-wifisettings|Manage known networks|List, add and forget saved Wi-Fi networks.|known networks;forget wifi;saved wifi;add network;wifi profiles;remove wifi;manage wifi networks;wifi settings;saved passwords wifi|network|n|10240-|
+network-ethernet|Ethernet|Wired connection status, IP assignment and DNS options.|ethernet;ip;wired;lan;ip address;dns;static ip;dhcp;ipv4;ipv6;change ip;metered connection;dns server;network profile;gateway;subnet|network|n|10240-|g.ethernet
+network-advancedsettings|Advanced network settings|Network adapters, data usage and more network options.|advanced network;network adapters;adapter options;network reset;hardware and connection properties;more adapter options;enable adapter;disable adapter|network|n|22000-|g.network-adapters
+network-advancedsharing|Advanced sharing settings|Network discovery, file and printer sharing.|advanced sharing;network discovery;file sharing;printer sharing;public network;private network;public folder sharing;password protected sharing|network|n|22000-|g.sharing
+network-airplanemode|Airplane mode|Turn off all wireless radios.|airplane mode;flight mode;radios;wireless off;bluetooth off;wifi off all|network|n|10240-|
+network-cellular|Cellular|Mobile data and SIM settings.|cellular;mobile data;sim;lte;5g;apn;data roaming;esim|network|n|10240-|
+network-mobilehotspot|Mobile hotspot|Share this PC's connection over Wi-Fi or Bluetooth.|hotspot;mobile hotspot;tether;share internet;wifi hotspot;internet sharing;network name;hotspot password|network|n|10240-|
+network-proxy|Proxy|Automatic and manual proxy configuration.|proxy;proxy server;vpn proxy;manual proxy;proxy address;port;pac;script address;bypass proxy;internet proxy|network|n|10240-|g.proxy
+network-vpn|VPN|Add, edit and connect VPN profiles.|vpn;add vpn;virtual private network;vpn connection;remove vpn;l2tp;ikev2;sstp;openvpn;connect vpn;work vpn;vpn over metered|network|n|10240-|
+network-dialup|Dial-up|Dial-up connection setup.|dial up;dialup;modem;pppoe;broadband connection|network|n|10240-|
+network-directaccess|DirectAccess|Corporate DirectAccess connection.|directaccess;always on vpn;enterprise network|network|n|10240-|
+network-firewall|Firewall and network protection|Windows Security firewall settings from the Network page.|firewall;windows firewall;network protection;domain network;private network;public network;block connections|network|n|22621-|g.firewall
+wifi-provisioning|Wi-Fi provisioning|Provisioned Wi-Fi networks from your organisation.|wifi provisioning;enterprise wifi;work wifi|network|n|10240-|
+datausage|Data usage|Per-app data use and data limits.|data usage;data limit;metered;data used;mobile data used;usage per app;bandwidth;reset usage|network|n|10240-|
+proximity|Nearby sharing proximity|Proximity-based sharing and connections.|proximity;nearby;near share|network|n|10240-|
+appsfeatures|Installed apps|List, modify and uninstall installed apps.|apps;installed apps;uninstall;remove program;uninstall program;programs;apps and features;repair app;modify app;sort apps;app size;uninstall software;add or remove programs|apps-startup|n|10240-|g.apps
+installed-apps|Installed apps (new)|Newer installed-apps page with sort, filter and app management.|installed apps;uninstall;manage apps;app list|apps-startup|n|26100-|g.apps
+appsfeatures-app|App details|Details and advanced options for one installed app.|app details;advanced options app;reset app;terminate app;app permissions;repair|apps-startup|n|10240-|
+advanced-apps|Advanced app settings|Where apps come from, sharing and app execution aliases.|advanced app settings;app execution aliases;choose where to get apps;archive apps;share across devices|apps-startup|n|26100-|
+appupdate|App updates|App update preferences and checks.|app updates;update apps;store updates|apps-startup|n|26100-|
+appactions|App actions|Apps' quick actions exposed to Windows.|app actions;ai actions;actions in apps|apps-startup|n|26100-|
+apps-appbrowserprotection|App and browser protection|Reputation-based protection for apps and browsers.|smartscreen;app and browser control;reputation protection;phishing protection|apps-startup|n|22000-|
+defaultapps|Default apps|Choose default apps and file type associations.|default apps;default browser;file associations;open with;default pdf;default mail;default music;default video;file type;protocol;reset default apps;set default|apps-startup|n|10240-|g.default-apps
+defaultbrowsersettings|Default browser|Choose and set the default web browser.|default browser;set chrome default;set firefox default;edge default;web browser;make default|apps-startup|n|10240-|
+phone-defaultapps|Phone default apps|Default apps for phone calls and messages.|phone default apps;calls default app;messages default app|apps-startup|n|10240-|
+optionalfeatures|Optional features|Add or remove optional Windows capabilities.|optional features;windows features;add feature;openssh;rsat;wsl;windows subsystem for linux;hyper-v;turn windows features on or off;net framework;telnet;sandbox;virtual machine platform|apps-startup|c|10240-|g.optional-features
+appsforwebsites|Apps for websites|Which apps open links from specific websites.|apps for websites;open links in app;web to app;url handlers|apps-startup|n|10240-|
+maps|Offline maps|Download and manage offline maps.|offline maps;maps;download map;map storage;metered maps|apps-startup|n|10240-|
+maps-downloadmaps|Download maps|Pick regions to download for offline use.|download maps;offline map region|apps-startup|n|10240-|
+videoplayback|Video playback|Video quality and HDR streaming options.|video playback;stream hdr;video quality;auto enhance video;battery video;playback settings|apps-startup|n|10240-|
+startupapps|Startup apps|Choose which apps start when you sign in.|startup;startup apps;autostart;run at login;disable startup;boot programs;apps that start with windows;startup impact;slow boot;login items;run on startup|apps-startup|n|10240-|g.startup
+extras|Extras|Extra optional settings pages from installed apps.|extras;app extras;additional settings|apps-startup|n|10240-|
+aicomponents|AI components|Local AI models and components installed on the PC.|ai components;npu;local ai;copilot plus;ai models;windows ml|apps-startup|n|26100-|
+clicktodo|Click to Do|Context actions on what is on screen.|click to do;screen actions;ai actions on screen;win click|apps-startup|n|26100-|
+recall|Recall|Recall snapshot history and its controls.|recall;snapshots;screen history;copilot plus recall;delete snapshots|apps-startup|n|26100-|
+recall-advanced|Recall advanced|Advanced Recall options and filters.|recall filters;recall exclusions;snapshot storage|apps-startup|n|26100-|
+gaming-gamebar|Game Bar|Xbox Game Bar shortcuts and options.|game bar;xbox game bar;win g;controller game bar;record shortcut|other|n|10240-|
+gaming-gamedvr|Captures|Game clip and screenshot capture settings.|captures;game dvr;record clips;screenshot folder;background recording;gaming capture|other|n|10240-|
+gaming-gamemode|Game Mode|Optimize PC resources while gaming.|game mode;gaming performance;fps;optimize games|other|n|10240-|
+gaming-fullscreen|Full screen experience|Console-like full screen experience for games.|fullscreen experience;gaming full screen;handheld mode;xbox experience|other|n|26100-|
+windowsupdate|Windows Update|Check for updates, pause updates and view history.|windows update;update;check for updates;pause updates;install updates;update windows;updates stuck;get latest updates;restart to update|other|n|10240-|g.windowsupdate
+windowsupdate-action|Check for updates|Trigger a Windows Update check.|check for updates;scan updates;update now|other|n|10240-|
+windowsupdate-history|Update history|View installed update history.|update history;failed updates;installed updates;kb;update errors|other|n|10240-|
+windowsupdate-optionalupdates|Optional updates|Optional driver and feature updates.|optional updates;driver updates;preview updates;quality updates|other|n|10240-|
+windowsupdate-options|Advanced update options|Receive other Microsoft product updates, metered, notifications.|advanced update options;update other microsoft products;metered updates;restart notifications;get me up to date|other|n|10240-|
+windowsupdate-restartoptions|Restart options|Schedule update restarts.|schedule restart;update restart time;restart now|other|n|10240-|
+windowsupdate-activehours|Active hours|Set hours when Windows will not restart for updates.|active hours;no restart hours;working hours|other|n|10240-|
+windowsupdate-uninstallupdates|Uninstall updates|Remove installed updates.|uninstall update;remove update;rollback update;kb uninstall|other|n|26100-|
+windowsupdate-ipu|In-place upgrade|In-place upgrade related options.|in place upgrade;upgrade windows;feature update|other|n|26100-|
+windowsupdate-anotheruser|Update as another user|Update flow for another signed-in user.|another user update;shared pc update|other|n|26100-|
+delivery-optimization|Delivery Optimization|Allow downloads from other PCs and bandwidth limits.|delivery optimization;peer to peer updates;p2p;download limits;bandwidth limit updates|other|n|10240-|
+delivery-optimization-activity|Delivery Optimization activity|Download and upload activity monitor.|delivery optimization activity;update upload;bandwidth used by updates|other|n|10240-|
+delivery-optimization-advanced|Delivery Optimization advanced|Bandwidth and upload limits.|advanced delivery optimization;upload limit;download limit|other|n|10240-|
+windowsdefender|Windows Security|Open Windows Security from Settings.|windows security;defender;antivirus;virus protection;windows defender;malware;security;scan|other|n|10240-|g.windows-security
+security|Privacy and security|Top-level group for security and permissions.|security;privacy and security;protection|other|n|22000-|
+security-baseline|Security baseline|Baseline security status of the device.|security baseline;secured core;hardening|other|n|26100-|
+security-deviceprotection|Device security|Core isolation, TPM and secure boot summary.|device security;core isolation;memory integrity;tpm;secure boot;vbs|other|n|22000-|
+security-virusandthreatprotection|Virus and threat protection|Real-time protection and scans.|virus protection;threat protection;real time protection;scan;ransomware;exclusions|other|n|22000-|
+findmydevice|Find my device|Locate this PC if it is lost.|find my device;locate pc;lost laptop;device tracking|other|n|10240-|
+search|Searching Windows|Search permissions and indexing options entry.|search;windows search;safe search;search history;cloud content search|other|n|10240-|g.search
+search-permissions|Search permissions|SafeSearch, cloud content search and history.|search permissions;safesearch;search history;search cloud|other|n|10240-|
+search-virtualassistant|Virtual assistant search|Search assistant integration.|search assistant;assistant|other|n|26100-|
+websearch|Web search|Web results in Windows search.|web search;bing search start;search web start menu|other|n|26100-|
+cortana-windowssearch|Search and Cortana|Legacy Cortana and search options.|cortana;search cortana;talk to cortana|other|n|10240-|
+privacy|Privacy|Top-level Privacy group.|privacy;permissions;app permissions|other|n|10240-|
+privacy-general|General privacy|Advertising ID, language list and tracking options.|advertising id;privacy general;app launch tracking;suggested content;tailored ads|other|n|10240-|
+privacy-speech|Online speech recognition|Speech services privacy.|online speech;speech privacy;voice data|other|n|10240-|
+privacy-speechtyping|Inking and typing personalization|Local dictionary and typing data.|inking and typing;custom dictionary;typing data|other|n|10240-|
+privacy-feedback|Diagnostics and feedback|Telemetry level, tailored experiences, delete diagnostic data.|diagnostics;feedback;telemetry;diagnostic data;send optional data;delete diagnostic data;feedback frequency|other|n|10240-|
+privacy-activityhistory|Activity history|Timeline data and clearing it.|activity history;timeline;clear history;recent activity|other|n|10240-|
+privacy-location|Location|Location services and per-app location access.|location;gps;location services;location history;where am i;default location;geofence;app location access|other|n|10240-|
+privacy-webcam|Camera privacy|Which apps may use the camera.|camera access;webcam privacy;allow apps camera;camera permission;block camera|other|n|10240-|
+privacy-webcam-spotlightactivity|Camera access activity|Recent camera use per app.|camera activity;recent camera use|other|n|26100-|
+privacy-microphone|Microphone privacy|Which apps may use the microphone.|microphone access;mic privacy;allow apps microphone;mic permission;block mic|other|n|10240-|
+privacy-voiceactivation|Voice activation|Let apps respond to voice keywords.|voice activation;hey cortana;keyword;listen for wake word|other|n|10240-|
+privacy-notifications|Notification access|Which apps can read notifications.|notification access;read notifications;allow apps notifications|other|n|10240-|
+privacy-accountinfo|Account info access|Allow apps to see your name and picture.|account info;app access to name;profile info|other|n|10240-|
+privacy-contacts|Contacts access|Which apps can read contacts.|contacts access;address book permissions|other|n|10240-|
+privacy-calendar|Calendar access|Which apps can read the calendar.|calendar access;appointments permission|other|n|10240-|
+privacy-phonecalls|Phone call access|Which apps can place or read calls.|phone calls permission;call access|other|n|10240-|
+privacy-callhistory|Call history access|Which apps can read call history.|call history permission;call log access;phone history privacy|other|n|10240-|
+privacy-email|Email access|Which apps can read email.|email permission;mail access|other|n|10240-|
+privacy-eyetracker|Eye tracker access|Which apps can use an eye tracker.|eye tracker permission;eye tracking privacy;gaze data access|other|n|10240-|
+privacy-tasks|Tasks access|Which apps can read tasks.|tasks permission;to do access|other|n|10240-|
+privacy-messaging|Messaging access|Which apps can read or send messages.|messages permission;sms access|other|n|10240-|
+privacy-radios|Radio control access|Which apps may turn radios on or off.|radios permission;bluetooth control apps;wifi control apps|other|n|10240-|
+privacy-customdevices|Other devices access|Apps and devices that do not pair with Windows.|other devices;sync with devices;trusted devices|other|n|10240-|
+privacy-backgroundapps|Background apps|Which apps may run in the background.|background apps;run in background;battery background;app background permission|other|n|10240-|
+privacy-appdiagnostics|App diagnostics access|Which apps can read diagnostics of other apps.|app diagnostics;process info permission|other|n|10240-|
+privacy-automaticfiledownloads|Automatic file downloads|Allow automatic downloads from sites.|automatic downloads;auto download files|other|n|10240-|
+privacy-documents|Documents access|Which apps can read the Documents library.|documents access;file access docs|other|n|10240-|
+privacy-downloadsfolder|Downloads access|Which apps can read the Downloads folder.|downloads access;file access downloads|other|n|10240-|
+privacy-musiclibrary|Music access|Which apps can read the Music library.|music access;music library permission;audio files privacy|other|n|10240-|
+privacy-pictures|Pictures access|Which apps can read the Pictures library.|pictures access;photos permission|other|n|10240-|
+privacy-videos|Videos access|Which apps can read the Videos library.|videos access;video library permission;movies folder privacy|other|n|10240-|
+privacy-broadfilesystemaccess|File system access|Allow apps to see all files.|file system access;broad file access;all files permission|other|n|10240-|
+privacy-motion|Motion access|Which apps can read motion sensors.|motion sensor permission;accelerometer access|other|n|10240-|
+privacy-graphicscaptureprogrammatic|Screenshot access|Let apps capture screenshots programmatically.|screenshot access;screen capture permission|other|n|22621-|
+privacy-graphicscapturewithoutborder|Screenshot border|Let apps capture without a border.|screen capture border;yellow border|other|n|22621-|
+privacy-presencesensing|Presence sensing privacy|Apps allowed to use presence sensors.|presence sensor permission;human presence privacy|other|n|22621-|
+privacy-systemaimodels|System AI models|Which apps can use on-device AI models.|ai model access;on device ai permission|other|n|26100-|
+privacy-foregroundtextaccess|Text and image generation|Apps using generative AI features.|text generation permission;ai text access|other|n|26100-|
+privacy-passkeys|Passkeys privacy|Passkey provider access.|passkey privacy;passkey provider access;webauthn privacy|other|n|26100-|
+privacy-cloudpc|Cloud PC privacy|Privacy settings for Cloud PC.|cloud pc privacy;windows 365|other|n|26100-|

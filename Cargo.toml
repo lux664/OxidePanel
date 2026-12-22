@@ -1,0 +1,80 @@
+[workspace]
+resolver = "3"
+# Every planned crate is a member from day one, so workers never edit this list.
+members = [
+    "crates/op-core",
+    "crates/op-win",
+    "crates/op-proto",
+    "crates/op-journal",
+    "crates/op-ui",
+    "crates/op-app",
+    "crates/op-helper",
+    "crates/oxide-redirect",
+]
+# The framework spike is its own workspace and is reference only.
+exclude = ["gui-spike"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+license = "MIT"
+authors = ["OxidePanel contributors"]
+publish = false
+
+[workspace.dependencies]
+# Internal crates.
+op-core = { path = "crates/op-core" }
+op-win = { path = "crates/op-win" }
+op-proto = { path = "crates/op-proto" }
+op-journal = { path = "crates/op-journal" }
+op-ui = { path = "crates/op-ui" }
+
+# UI: the official crates only. No forks, no gpui-component.
+gpui = "=0.3.0"
+gpui_platform = "=0.3.0"
+
+# Must stay on the same minor as gpui's own `windows` dependency (0.62) so the
+# workspace builds a single copy. Check with `cargo tree -d -p windows`.
+windows = "0.62"
+
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+postcard = { version = "1", default-features = false, features = ["use-std"] }
+unicode-segmentation = "1"
+futures = { version = "0.3", default-features = false, features = ["std", "async-await"] }
+raw-window-handle = "0.6"
+anyhow = "1"
+log = "0.4"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+print_stdout = "warn"
+undocumented_unsafe_blocks = "warn"
+
+# Development builds: keep disk use and link time down. Dependencies get light
+# optimisation so the UI stays responsive in debug, and no debug info at all.
+[profile.dev]
+debug = "line-tables-only"
+incremental = true
+
+[profile.dev.package."*"]
+opt-level = 1
+debug = false
+
+[profile.test]
+debug = "line-tables-only"
+
+# Shipping build.
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
+debug = false

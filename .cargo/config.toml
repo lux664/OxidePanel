@@ -1,0 +1,5 @@
+# Link the C runtime into each program. Otherwise all three need
+# vcruntime140.dll, which Windows does not ship and neither the zip nor Setup
+# installs; the elevated helper also loads one DLL fewer.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
